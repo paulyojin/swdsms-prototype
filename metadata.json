@@ -1,0 +1,7 @@
+{
+  "name": "SWDSMS - School Welfare Management System",
+  "description": "A comprehensive student welfare and incident reporting system featuring anonymous reporting, administrative dashboards, and AI-powered incident analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
